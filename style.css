@@ -1,0 +1,18 @@
+body {
+    font-family: Verdana;
+    margin: 30px;
+}
+
+input {
+    width: 200px;
+    padding: 5px;
+}
+
+button {
+    padding: 6px 12px;
+    margin-top: 10px;
+}
+
+li {
+    margin: 8px 0;
+}
